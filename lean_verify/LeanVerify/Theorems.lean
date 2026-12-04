@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms taproot_reentrancy_blocked
+#print axioms taproot_underpaid_rejected
+#print axioms taproot_zero_owner_rejected
+#print axioms taproot_mint_preserves_cap
+#print axioms taproot_mint_conserves_supply_diff
+end LeanVerify
